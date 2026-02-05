@@ -1,9 +1,11 @@
 import './App.css';
-
+import Header from './components/Header.jsx';
+import Index from './components/Index.jsx';
 function App() {
   return (
     <>
-      <h1>Hello World</h1>
+      <Header />
+      <Index />
     </>
   );
 }
