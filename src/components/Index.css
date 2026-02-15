@@ -24,33 +24,3 @@
   background-color: #dee2e6;
   cursor: pointer;
 }
-
-.btn-box {
-  display: flex;
-  justify-content: end;
-  gap: 1.6rem;
-  margin-bottom: 2rem;
-}
-
-.sort {
-  /* margin-bottom: 2rem; */
-  max-width: fit-content;
-  /* display: flex; */
-  /* margin-left: auto; */
-}
-
-#find-nearby-btn {
-  display: flex;
-  gap: 0.8rem;
-  align-items: center;
-  background-color: #fff;
-  border-color: #dee2e6;
-}
-
-#find-nearby-btn:hover {
-  border-color: #adb5bd;
-}
-
-#find-nearby-btn.active {
-  background-color: #f1f3f5;
-}
